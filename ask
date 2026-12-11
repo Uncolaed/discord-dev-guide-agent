@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Run the agent from anywhere in the repo:  ./ask
+cd "$(dirname "$0")" || exit 1
+exec env PYTHONPATH=src .venv/bin/python -m agent.cli "$@"

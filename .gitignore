@@ -1,0 +1,32 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+.ruff_cache/
+*.py[cod]
+.pytest_cache/
+.venv/
+dist/
+build/
+*.egg-info/
+data/discord-api-docs/
+data/chroma/
+data/models/
+artifacts/tmp/
+artifacts/*.db
+artifacts/*.sqlite*
+
+# Default CLI trace sink: ad-hoc runs, not evidence. demo.jsonl is the evidence.
+artifacts/traces/session.jsonl
+
+# Raw screen recording; the compressed copies in docs/media/ are committed.
+/demo.mp4
+
+# Web build inputs/outputs that are not source
+web/node_modules/
+web/.vite/
+*.tsbuildinfo
+
+# The built front end IS committed so ./api works without Node.
+!web/dist/
+!web/dist/**

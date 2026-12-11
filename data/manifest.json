@@ -1,0 +1,123 @@
+{
+  "source_repo": "https://github.com/discord/discord-api-docs",
+  "commit": "6f72f0333fc723a1c2951a1c21df3d64532897de",
+  "commit_date": "2026-12-09T10:34:05-08:00",
+  "recorded_at": "2026-12-10T18:35:10+00:00",
+  "primary": {
+    "note": "Mandated by the lab quiz",
+    "patterns": [
+      {
+        "glob": "developers/activities/**/*.mdx",
+        "kind": "activity guides",
+        "files": [
+          {
+            "path": "developers/activities/building-an-activity.mdx",
+            "bytes": 32768
+          },
+          {
+            "path": "developers/activities/design-patterns.mdx",
+            "bytes": 15791
+          },
+          {
+            "path": "developers/activities/development-guides/assets-and-metadata.mdx",
+            "bytes": 2681
+          },
+          {
+            "path": "developers/activities/development-guides/growth-and-referrals.mdx",
+            "bytes": 8631
+          },
+          {
+            "path": "developers/activities/development-guides/layout.mdx",
+            "bytes": 4520
+          },
+          {
+            "path": "developers/activities/development-guides/local-development.mdx",
+            "bytes": 11544
+          },
+          {
+            "path": "developers/activities/development-guides/mobile.mdx",
+            "bytes": 3354
+          },
+          {
+            "path": "developers/activities/development-guides/multiplayer-experience.mdx",
+            "bytes": 11474
+          },
+          {
+            "path": "developers/activities/development-guides/networking.mdx",
+            "bytes": 4985
+          },
+          {
+            "path": "developers/activities/development-guides/production-readiness.mdx",
+            "bytes": 2623
+          },
+          {
+            "path": "developers/activities/development-guides/user-actions.mdx",
+            "bytes": 10229
+          },
+          {
+            "path": "developers/activities/development-guides.mdx",
+            "bytes": 8157
+          },
+          {
+            "path": "developers/activities/how-activities-work.mdx",
+            "bytes": 5887
+          },
+          {
+            "path": "developers/activities/overview.mdx",
+            "bytes": 4560
+          }
+        ]
+      },
+      {
+        "glob": "developers/tutorials/*.mdx",
+        "kind": "official tutorials",
+        "files": [
+          {
+            "path": "developers/tutorials/configuring-app-metadata-for-linked-roles.mdx",
+            "bytes": 10408
+          },
+          {
+            "path": "developers/tutorials/developing-a-user-installable-app.mdx",
+            "bytes": 23514
+          },
+          {
+            "path": "developers/tutorials/hosting-on-cloudflare-workers.mdx",
+            "bytes": 14245
+          },
+          {
+            "path": "developers/tutorials/using-community-invites.mdx",
+            "bytes": 12250
+          }
+        ]
+      }
+    ],
+    "file_count": 18
+  },
+  "supplementary": {
+    "note": "Indexed and tagged separately; outside the quiz corpus but required to answer the Gateway sample question",
+    "patterns": [
+      {
+        "glob": "developers/events/gateway.mdx",
+        "kind": "Gateway close codes: 'Invalid Shard'",
+        "files": [
+          {
+            "path": "developers/events/gateway.mdx",
+            "bytes": 52760
+          }
+        ]
+      },
+      {
+        "glob": "developers/topics/opcodes-and-status-codes.mdx",
+        "kind": "numeric close/op codes",
+        "files": [
+          {
+            "path": "developers/topics/opcodes-and-status-codes.mdx",
+            "bytes": 79823
+          }
+        ]
+      }
+    ],
+    "file_count": 2
+  },
+  "total_file_count": 20
+}

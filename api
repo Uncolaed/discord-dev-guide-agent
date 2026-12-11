@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Serve the agent over HTTP: ./api  then open http://127.0.0.1:8000
+# Prompts for an API key if none is configured, exactly like ./ask.
+cd "$(dirname "$0")" || exit 1
+exec env PYTHONPATH=src .venv/bin/python -m agent.serve "$@"

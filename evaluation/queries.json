@@ -1,0 +1,111 @@
+[
+  {
+    "id": "Q1",
+    "question": "My embedded web app inside Discord gets blocked by the browser's Content Security Policy whenever it tries to fetch data from my external backend API. Why is this happening and how do I fix it?",
+    "gold": [
+      {
+        "path": "developers/activities/development-guides/networking.mdx",
+        "contains": "blocked:csp"
+      }
+    ],
+    "note": "Quiz sample. The answer is the URL-mapping/patchUrlMappings passage."
+  },
+  {
+    "id": "Q2",
+    "question": "How do I map an external API URL so my Activity can call it without hitting the CSP sandbox?",
+    "gold": [
+      {
+        "path": "developers/activities/development-guides/networking.mdx",
+        "contains": "patchUrlMappings"
+      }
+    ],
+    "note": "Same page, different passage from Q1."
+  },
+  {
+    "id": "Q3",
+    "question": "What is the Gateway Close Event code for Invalid Shard, and can I reconnect?",
+    "gold": [
+      {
+        "path": "developers/events/gateway.mdx",
+        "contains": "Invalid Shard"
+      },
+      {
+        "path": "developers/topics/opcodes-and-status-codes.mdx",
+        "contains": "Invalid Shard"
+      }
+    ],
+    "note": "Quiz sample. Supplementary corpus only."
+  },
+  {
+    "id": "Q4",
+    "question": "Which close code means the session is no longer valid and should not be resumed?",
+    "gold": [
+      {
+        "path": "developers/topics/opcodes-and-status-codes.mdx",
+        "contains": "4006"
+      }
+    ],
+    "note": "Reference table; exact-code lookup."
+  },
+  {
+    "id": "Q5",
+    "question": "What are Linked Roles in Discord?",
+    "gold": [
+      {
+        "path": "developers/tutorials/configuring-app-metadata-for-linked-roles.mdx",
+        "contains": "role connection metadata"
+      }
+    ],
+    "note": "Quiz sample turn 1."
+  },
+  {
+    "id": "Q6",
+    "question": "Give me the .env variables needed for that tutorial.",
+    "gold": [
+      {
+        "path": "developers/tutorials/configuring-app-metadata-for-linked-roles.mdx",
+        "contains": "COOKIE_SECRET"
+      }
+    ],
+    "note": "Quiz sample turn 2. Short follow-up: the hardest query in the set."
+  },
+  {
+    "id": "Q6b",
+    "question": "What .env variables are needed for the Linked Roles tutorial?",
+    "gold": [
+      {
+        "path": "developers/tutorials/configuring-app-metadata-for-linked-roles.mdx",
+        "contains": "COOKIE_SECRET"
+      }
+    ],
+    "note": "Q6 after the agent rewrites the follow-up using conversation history."
+  },
+  {
+    "id": "Q7",
+    "question": "How do I test my Activity locally over HTTPS with a tunnel?",
+    "gold": [
+      {
+        "path": "developers/activities/development-guides/local-development.mdx",
+        "contains": "cloudflared"
+      }
+    ],
+    "note": "Setup guidance."
+  },
+  {
+    "id": "Q8",
+    "question": "Can I lock the orientation of my embedded application?",
+    "gold": [
+      {
+        "path": "developers/activities/development-guides/layout.mdx",
+        "contains": "Locking Application Orientation"
+      }
+    ],
+    "note": "Feature lookup."
+  },
+  {
+    "id": "Q9",
+    "question": "What is the capital of France?",
+    "gold": [],
+    "note": "Negative control: nothing in the corpus should be a good match."
+  }
+]

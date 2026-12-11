@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+/* Design tokens lifted from the truncore build (assets/index-*.css):
+   light surface, blue primary, IBM Plex Sans, .625rem radius. */
+:root {
+  --background: oklch(98.2% 0.003 264);
+  --foreground: oklch(20.5% 0.018 266);
+  --card: oklch(100% 0 0);
+  --card-foreground: oklch(20.5% 0.018 266);
+  --primary: oklch(50% 0.2 263);
+  --primary-foreground: oklch(99% 0.004 264);
+  --secondary: oklch(95.5% 0.005 264);
+  --secondary-foreground: oklch(25.5% 0.02 266);
+  --muted: oklch(96.2% 0.004 264);
+  --muted-foreground: oklch(52% 0.018 264);
+  --accent: oklch(95% 0.022 263);
+  --accent-foreground: oklch(42% 0.18 263);
+  --destructive: oklch(56% 0.21 25);
+  --success: oklch(55% 0.13 155);
+  --border: oklch(91.8% 0.006 264);
+  --input: oklch(89% 0.008 264);
+  --ring: oklch(50% 0.2 263);
+  --radius: 0.625rem;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-success: var(--success);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius-lg: var(--radius);
+  --radius-md: calc(var(--radius) - 2px);
+  --font-sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+  html {
+    color-scheme: light;
+  }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    font-feature-settings: "ss01", "ss02";
+    letter-spacing: -0.006em;
+  }
+  ::selection {
+    background-color: color-mix(in oklab, var(--primary) 20%, transparent);
+  }
+}
+
+@layer utilities {
+  .prose-answer {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+  .prose-answer pre {
+    background: var(--muted);
+    padding: 0.75rem;
+    border-radius: 0.5rem;
+    overflow-x: auto;
+    font-size: 0.8125rem;
+  }
+  .prose-answer code {
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
+    background: var(--muted);
+    padding: 0.1rem 0.3rem;
+    border-radius: 0.25rem;
+  }
+  .prose-answer pre code {
+    background: none;
+    padding: 0;
+  }
+}

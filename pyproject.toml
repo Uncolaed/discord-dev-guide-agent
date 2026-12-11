@@ -1,0 +1,29 @@
+[project]
+name = "discord-dev-guide-agent"
+version = "0.0.0"
+description = "LangGraph agent answering Discord Activities and tutorial questions from the official docs corpus"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "langgraph>=0.6",
+    "langchain-core>=0.3",
+    "langchain-text-splitters>=0.3",
+    "chromadb>=1.0",
+    "sentence-transformers>=5.0",
+    "python-dotenv>=1.0",
+    "langchain-openai>=1.8.8",
+    "langchain-google-genai>=4.6.0",
+    "fastapi>=0.167.0",
+    "uvicorn>=0.56.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+]
+
+[tool.uv]
+# Source tree is used directly; no build backend or installed package.
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
